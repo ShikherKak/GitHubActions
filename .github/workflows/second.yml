@@ -1,0 +1,9 @@
+name: secondWF
+on: push
+
+jobs:
+  my-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: mysecondstep
+        run: echo "Second check added"
